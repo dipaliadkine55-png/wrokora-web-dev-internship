@@ -1,2 +1,2 @@
-# wrokora-web-dev-internship
-persional portfolio html css
+# wrokora internship task1
+persional profile page html & css
