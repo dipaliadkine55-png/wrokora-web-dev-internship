@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roast &amp; Crumb — Neighborhood Coffee &amp; Bakery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="#top">Roast &amp; Crumb</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#features">Why Us</a></li>
+          <li><a href="#pricing">Menu &amp; Plans</a></li>
+          <li><a href="#visit" class="btn-nav">Visit Café</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="badge">Small-Batch Roastery &amp; Bakery</p>
+          <h1 id="hero-title">Freshly Roasted Coffee &amp; Warm Morning Pastries</h1>
+          <p class="hero-text">
+            Crafted daily with single-origin beans, sourdough starters, and calm seating
+            designed for slow mornings and focused work sessions.
+          </p>
+          <div class="hero-cta">
+            <a href="#pricing" class="btn btn-primary">Explore Plans</a>
+            <a href="#features" class="btn btn-outline">See Highlights</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=80"
+            alt="Ceramic cup of freshly poured latte art on a warm wooden café table"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features-section" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title">What Makes Our Café Different</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Daily Micro-Lot Roasts</h3>
+            <p>
+              Roasted in small batches every morning for balanced sweetness, clarity,
+              and clean finish in espresso or pour-over.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3> naturally Leavened Bakery</h3>
+            <p>
+              Flaky laminated croissants, cardamom buns, and crusty country loaves
+              baked fresh before doors open.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Quiet Work &amp; Study Nooks</h3>
+            <p>
+              Fast Wi-Fi, accessible power outlets at every booth, and natural daylight
+              without loud blenders near work tables.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing-section" aria-labelledby="pricing-title">
+      <div class="container">
+        <h2 id="pricing-title">Coffee Club &amp; Tasting Passes</h2>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Morning Sip</h3>
+            <p class="price">$19<span>/mo</span></p>
+            <p>For casual visitors stopping by for filter coffee a few times a week.</p>
+            <ul>
+              <li>8 drip or batch-brew coffees monthly</li>
+              <li>10% off pastry add-ons</li>
+              <li>Priority counter pickup</li>
+            </ul>
+            <a href="#visit" class="btn btn-outline">Choose Morning Sip</a>
+          </article>
+
+          <article class="price-card featured">
+            <h3>Daily Ritual</h3>
+            <p class="price">$39<span>/mo</span></p>
+            <p>Our most popular pass for regulars and remote workers.</p>
+            <ul>
+              <li>1 specialty drink daily (espresso or pour-over)</li>
+              <li>4 bakery pastries per month</li>
+              <li>Reserved quiet desk hours</li>
+            </ul>
+            <a href="#visit" class="btn btn-primary">Choose Daily Ritual</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Roaster’s Table</h3>
+            <p class="price">$59<span>/mo</span></p>
+            <p>Includes monthly whole-bean bags and tasting sessions.</p>
+            <ul>
+              <li>Unlimited filter coffee &amp; 1 signature drink/day</li>
+              <li>2 x 250g whole-bean bags shipped or picked up</li>
+              <li>Monthly cupping &amp; tasting invite</li>
+            </ul>
+            <a href="#visit" class="btn btn-outline">Choose Roaster’s Table</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="visit" class="site-footer">
+    <div class="container footer-bar">
+      <div>
+        <strong>Roast &amp; Crumb Café</strong>
+        <p>Open daily 7:00 AM – 7:00 PM &bull; hello@roastandcrumb.example</p>
+      </div>
+      <a href="#top" class="back-top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

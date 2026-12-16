@@ -1,2 +1,2 @@
-# wrokora internship task1
-persional profile page html & css
+# wrokora webd dev task3
+responsive landing page
